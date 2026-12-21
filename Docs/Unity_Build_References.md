@@ -16,3 +16,12 @@ Documentation was consulted to correct the placeholder revision, deprecated targ
 - GameCI custom build method and explicit failure exit: https://game.ci/docs/github/builder/
 - GameCI license configuration for the repository owner: https://game.ci/docs/github/activation/
 The workflow is prepared but has not run; an authorized, licensed Unity build environment is required. Never put credentials in project source or conversation.
+
+Unity Build Automation cloud mode:
+- https://docs.unity.com/en-us/build-automation/get-started-with-build-automation/connect-your-version-control-system
+- https://docs.unity.com/en-us/build-automation/advanced-build-configuration/run-custom-scripts-during-the-build-process
+- https://docs.unity.com/en-us/build-automation/advanced-build-configuration/specify-the-scene-to-be-built
+- https://docs.unity.com/en-us/build-automation/sign-build-artifacts/sign-an-android-application
+- https://docs.unity.com/en-us/build-automation/reference/available-android-sdk-versions
+- https://docs.unity.com/en-us/devops/pricing/free-plan
+These instructions are based on the official docs, not an executed cloud build.

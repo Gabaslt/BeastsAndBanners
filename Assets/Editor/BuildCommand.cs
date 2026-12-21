@@ -31,15 +31,26 @@ namespace BeastsAndBanners.Editor
             catch(Exception error){Debug.LogException(error);EditorApplication.Exit(1);return;}
             EditorApplication.Exit(0);
         }
-        [MenuItem("Beasts & Banners/Build Android APK")]
-        public static void BuildAndroid(){
+        // Unity Build Automation pre-export hook: run the same checks and create the
+        // same scene/player settings, but leave packaging and signing to Unity Cloud.
+        // Do not call BuildPipeline.BuildPlayer or EditorApplication.Exit from this hook.
+        public static void PrepareCloudAndroid(){
             CombatRegressionChecks.Run();ArtImportChecks.Run();OnlineContractChecks.Run();PrepareScene();
+            ConfigureAndroidPlayer();
+            AssetDatabase.SaveAssets();
+            Debug.Log("Beasts & Banners Android pre-export checks complete.");
+        }
+        static void ConfigureAndroidPlayer(){
             PlayerSettings.productName="Beasts & Banners";PlayerSettings.companyName="BeastsAndBannersStudio";
             PlayerSettings.applicationIdentifier="com.beastsandbanners.game";PlayerSettings.defaultInterfaceOrientation=UIOrientation.Portrait;
             PlayerSettings.SetScriptingBackend(NamedBuildTarget.Android,ScriptingImplementation.IL2CPP);
             PlayerSettings.Android.targetArchitectures=AndroidArchitecture.ARM64;PlayerSettings.Android.forceInternetPermission=true;
-            PlayerSettings.Android.minSdkVersion=AndroidSdkVersions.AndroidApiLevel26;PlayerSettings.Android.targetSdkVersion=AndroidSdkVersions.AndroidApiLevelAuto;
-            PlayerSettings.bundleVersion="0.0.1";PlayerSettings.Android.bundleVersionCode=7;EditorUserBuildSettings.buildAppBundle=false;
+            PlayerSettings.Android.minSdkVersion=AndroidSdkVersions.AndroidApiLevel26;PlayerSettings.Android.targetSdkVersion=AndroidSdkVersions.AndroidApiLevel35;
+            PlayerSettings.bundleVersion="0.0.1";PlayerSettings.Android.bundleVersionCode=8;EditorUserBuildSettings.buildAppBundle=false;
+        }
+        [MenuItem("Beasts & Banners/Build Android APK")]
+        public static void BuildAndroid(){
+            PrepareCloudAndroid();
             Directory.CreateDirectory("Builds/Android");
             if(File.Exists(ApkPath))File.Delete(ApkPath); // Avoid validating a stale artifact after a failed build.
             var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{ScenePath},locationPathName=ApkPath,target=BuildTarget.Android,options=BuildOptions.None});

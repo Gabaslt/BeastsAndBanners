@@ -44,3 +44,13 @@ if models.exists():
         print('29 authored model files and Blender import validation manifest checked.')
 print(f'{len(scripts)} C# files: delimiter checks passed; 15 sites, 16 quest IDs, audio, manifest and editor revision checked.')
 print('Not a C# compiler, Unity renderer, Android APK check, or device playtest.')
+
+scene=(root/'Assets/Scenes/Main.unity').read_text()
+scene_meta=(root/'Assets/Scenes/Main.unity.meta').read_text()
+script_meta=(root/'Assets/Scripts/UI/MainGame.cs.meta').read_text()
+build_settings=(root/'ProjectSettings/EditorBuildSettings.asset').read_text()
+guid=lambda x:re.search(r'(?m)^guid: ([a-f0-9]{32})$',x).group(1)
+assert guid(script_meta) in scene and guid(scene_meta) in build_settings
+assert 'Assets/Scenes/Main.unity' in build_settings
+assert 'public static void PrepareCloudAndroid()' in (root/'Assets/Editor/BuildCommand.cs').read_text()
+print('Bootstrap scene, stable script/scene GUIDs and cloud pre-export method checked structurally.')
