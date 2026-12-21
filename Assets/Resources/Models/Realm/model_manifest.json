@@ -1,0 +1,22 @@
+[
+  {
+    "file": "RealmKeep.fbx",
+    "triangles": 2200,
+    "mesh_objects": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  },
+  {
+    "file": "TerritoryOutpost.fbx",
+    "triangles": 2200,
+    "mesh_objects": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  }
+]

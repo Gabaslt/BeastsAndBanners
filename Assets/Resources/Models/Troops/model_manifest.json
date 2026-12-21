@@ -1,0 +1,84 @@
+[
+  {
+    "file": "Infantry.fbx",
+    "triangles": 4038,
+    "mesh_objects": 13,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor",
+      "ChestPivot",
+      "HeadPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "KneeLPivot",
+      "KneeRPivot",
+      "ArmLPivot",
+      "ArmRPivot",
+      "WeaponPivot"
+    ]
+  },
+  {
+    "file": "Archers.fbx",
+    "triangles": 3150,
+    "mesh_objects": 14,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor",
+      "ChestPivot",
+      "HeadPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "KneeLPivot",
+      "KneeRPivot",
+      "ArmLPivot",
+      "ArmRPivot",
+      "WeaponPivot",
+      "ProjectileAnchor",
+      "TailPivot"
+    ]
+  },
+  {
+    "file": "Cavalry.fbx",
+    "triangles": 3508,
+    "mesh_objects": 19,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor",
+      "ChestPivot",
+      "HeadPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "KneeLPivot",
+      "KneeRPivot",
+      "ArmLPivot",
+      "ArmRPivot",
+      "WeaponPivot",
+      "MountPivot",
+      "MountHeadPivot",
+      "MountFrontLPivot",
+      "MountFrontRPivot",
+      "MountRearLPivot",
+      "MountRearRPivot"
+    ]
+  },
+  {
+    "file": "Siege.fbx",
+    "triangles": 2684,
+    "mesh_objects": 8,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor",
+      "LauncherPivot",
+      "BoltPivot",
+      "FrontLWheelPivot",
+      "FrontRWheelPivot",
+      "RearLWheelPivot",
+      "RearRWheelPivot",
+      "ProjectileAnchor"
+    ]
+  }
+]

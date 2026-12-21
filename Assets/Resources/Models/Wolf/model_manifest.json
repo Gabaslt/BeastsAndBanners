@@ -1,0 +1,464 @@
+[
+  {
+    "star": 0,
+    "lod": false,
+    "file": "Wolf_0.fbx",
+    "mesh_objects": 15,
+    "triangles": 26942,
+    "bounds": [
+      [
+        -1.1469,
+        0.6676
+      ],
+      [
+        -0.482,
+        0.7193
+      ],
+      [
+        0.01,
+        2.4335
+      ]
+    ],
+    "pivots": [
+      "ArmLPivot",
+      "ArmRPivot",
+      "ChestPivot",
+      "Ear-1",
+      "Ear1",
+      "Eye-1",
+      "Eye1",
+      "HeadPivot",
+      "HipsPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "PawGrip",
+      "PawGrip.001",
+      "SwordPivot",
+      "TailPivot"
+    ]
+  },
+  {
+    "star": 0,
+    "lod": true,
+    "file": "Wolf_0_LOD.fbx",
+    "mesh_objects": 15,
+    "triangles": 10492,
+    "bounds": [
+      [
+        -1.1443,
+        0.6676
+      ],
+      [
+        -0.4819,
+        0.716
+      ],
+      [
+        0.0101,
+        2.4338
+      ]
+    ],
+    "pivots": [
+      "ArmLPivot",
+      "ArmRPivot",
+      "ChestPivot",
+      "Ear-1",
+      "Ear1",
+      "Eye-1",
+      "Eye1",
+      "HeadPivot",
+      "HipsPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "PawGrip",
+      "PawGrip.001",
+      "SwordPivot",
+      "TailPivot"
+    ]
+  },
+  {
+    "star": 1,
+    "lod": false,
+    "file": "Wolf_1.fbx",
+    "mesh_objects": 15,
+    "triangles": 27872,
+    "bounds": [
+      [
+        -1.1469,
+        0.6676
+      ],
+      [
+        -0.482,
+        0.7193
+      ],
+      [
+        0.01,
+        2.4335
+      ]
+    ],
+    "pivots": [
+      "ArmLPivot",
+      "ArmRPivot",
+      "ChestPivot",
+      "Ear-1",
+      "Ear1",
+      "Eye-1",
+      "Eye1",
+      "HeadPivot",
+      "HipsPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "PawGrip",
+      "PawGrip.001",
+      "SwordPivot",
+      "TailPivot"
+    ]
+  },
+  {
+    "star": 1,
+    "lod": true,
+    "file": "Wolf_1_LOD.fbx",
+    "mesh_objects": 15,
+    "triangles": 10856,
+    "bounds": [
+      [
+        -1.1469,
+        0.6676
+      ],
+      [
+        -0.4819,
+        0.716
+      ],
+      [
+        0.0101,
+        2.4338
+      ]
+    ],
+    "pivots": [
+      "ArmLPivot",
+      "ArmRPivot",
+      "ChestPivot",
+      "Ear-1",
+      "Ear1",
+      "Eye-1",
+      "Eye1",
+      "HeadPivot",
+      "HipsPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "PawGrip",
+      "PawGrip.001",
+      "SwordPivot",
+      "TailPivot"
+    ]
+  },
+  {
+    "star": 2,
+    "lod": false,
+    "file": "Wolf_2.fbx",
+    "mesh_objects": 15,
+    "triangles": 30826,
+    "bounds": [
+      [
+        -1.1469,
+        0.6676
+      ],
+      [
+        -0.482,
+        0.7193
+      ],
+      [
+        0.01,
+        2.4335
+      ]
+    ],
+    "pivots": [
+      "ArmLPivot",
+      "ArmRPivot",
+      "ChestPivot",
+      "Ear-1",
+      "Ear1",
+      "Eye-1",
+      "Eye1",
+      "HeadPivot",
+      "HipsPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "PawGrip",
+      "PawGrip.001",
+      "SwordPivot",
+      "TailPivot"
+    ]
+  },
+  {
+    "star": 2,
+    "lod": true,
+    "file": "Wolf_2_LOD.fbx",
+    "mesh_objects": 15,
+    "triangles": 12008,
+    "bounds": [
+      [
+        -1.1469,
+        0.6676
+      ],
+      [
+        -0.4819,
+        0.716
+      ],
+      [
+        0.0101,
+        2.4338
+      ]
+    ],
+    "pivots": [
+      "ArmLPivot",
+      "ArmRPivot",
+      "ChestPivot",
+      "Ear-1",
+      "Ear1",
+      "Eye-1",
+      "Eye1",
+      "HeadPivot",
+      "HipsPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "PawGrip",
+      "PawGrip.001",
+      "SwordPivot",
+      "TailPivot"
+    ]
+  },
+  {
+    "star": 3,
+    "lod": false,
+    "file": "Wolf_3.fbx",
+    "mesh_objects": 16,
+    "triangles": 35710,
+    "bounds": [
+      [
+        -1.1849,
+        0.6676
+      ],
+      [
+        -0.482,
+        0.7193
+      ],
+      [
+        0.01,
+        2.4335
+      ]
+    ],
+    "pivots": [
+      "ArmLPivot",
+      "ArmRPivot",
+      "CapePivot",
+      "ChestPivot",
+      "Ear-1",
+      "Ear1",
+      "Eye-1",
+      "Eye1",
+      "HeadPivot",
+      "HipsPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "PawGrip",
+      "PawGrip.001",
+      "SwordPivot",
+      "TailPivot"
+    ]
+  },
+  {
+    "star": 3,
+    "lod": true,
+    "file": "Wolf_3_LOD.fbx",
+    "mesh_objects": 16,
+    "triangles": 13908,
+    "bounds": [
+      [
+        -1.184,
+        0.6676
+      ],
+      [
+        -0.4819,
+        0.716
+      ],
+      [
+        0.0101,
+        2.4338
+      ]
+    ],
+    "pivots": [
+      "ArmLPivot",
+      "ArmRPivot",
+      "CapePivot",
+      "ChestPivot",
+      "Ear-1",
+      "Ear1",
+      "Eye-1",
+      "Eye1",
+      "HeadPivot",
+      "HipsPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "PawGrip",
+      "PawGrip.001",
+      "SwordPivot",
+      "TailPivot"
+    ]
+  },
+  {
+    "star": 4,
+    "lod": false,
+    "file": "Wolf_4.fbx",
+    "mesh_objects": 16,
+    "triangles": 37934,
+    "bounds": [
+      [
+        -1.1849,
+        0.7299
+      ],
+      [
+        -0.482,
+        0.7193
+      ],
+      [
+        0.01,
+        2.4335
+      ]
+    ],
+    "pivots": [
+      "ArmLPivot",
+      "ArmRPivot",
+      "CapePivot",
+      "ChestPivot",
+      "Ear-1",
+      "Ear1",
+      "Eye-1",
+      "Eye1",
+      "HeadPivot",
+      "HipsPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "PawGrip",
+      "PawGrip.001",
+      "SwordPivot",
+      "TailPivot"
+    ]
+  },
+  {
+    "star": 4,
+    "lod": true,
+    "file": "Wolf_4_LOD.fbx",
+    "mesh_objects": 16,
+    "triangles": 14778,
+    "bounds": [
+      [
+        -1.1841,
+        0.7299
+      ],
+      [
+        -0.4819,
+        0.716
+      ],
+      [
+        0.0101,
+        2.4338
+      ]
+    ],
+    "pivots": [
+      "ArmLPivot",
+      "ArmRPivot",
+      "CapePivot",
+      "ChestPivot",
+      "Ear-1",
+      "Ear1",
+      "Eye-1",
+      "Eye1",
+      "HeadPivot",
+      "HipsPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "PawGrip",
+      "PawGrip.001",
+      "SwordPivot",
+      "TailPivot"
+    ]
+  },
+  {
+    "star": 5,
+    "lod": false,
+    "file": "Wolf_5.fbx",
+    "mesh_objects": 16,
+    "triangles": 38402,
+    "bounds": [
+      [
+        -1.2258,
+        0.8596
+      ],
+      [
+        -0.482,
+        0.7193
+      ],
+      [
+        -0.0186,
+        2.4335
+      ]
+    ],
+    "pivots": [
+      "ArmLPivot",
+      "ArmRPivot",
+      "CapePivot",
+      "ChestPivot",
+      "Ear-1",
+      "Ear1",
+      "Eye-1",
+      "Eye1",
+      "HeadPivot",
+      "HipsPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "PawGrip",
+      "PawGrip.001",
+      "SwordPivot",
+      "TailPivot"
+    ]
+  },
+  {
+    "star": 5,
+    "lod": true,
+    "file": "Wolf_5_LOD.fbx",
+    "mesh_objects": 16,
+    "triangles": 14960,
+    "bounds": [
+      [
+        -1.225,
+        0.859
+      ],
+      [
+        -0.4819,
+        0.716
+      ],
+      [
+        -0.0185,
+        2.4338
+      ]
+    ],
+    "pivots": [
+      "ArmLPivot",
+      "ArmRPivot",
+      "CapePivot",
+      "ChestPivot",
+      "Ear-1",
+      "Ear1",
+      "Eye-1",
+      "Eye1",
+      "HeadPivot",
+      "HipsPivot",
+      "LegLPivot",
+      "LegRPivot",
+      "PawGrip",
+      "PawGrip.001",
+      "SwordPivot",
+      "TailPivot"
+    ]
+  }
+]

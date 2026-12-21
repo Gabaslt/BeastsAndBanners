@@ -1,0 +1,112 @@
+[
+  {
+    "file": "TownHall.fbx",
+    "triangles": 26686,
+    "meshes": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  },
+  {
+    "file": "Barracks.fbx",
+    "triangles": 10320,
+    "meshes": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  },
+  {
+    "file": "Farm.fbx",
+    "triangles": 10044,
+    "meshes": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  },
+  {
+    "file": "LumberMill.fbx",
+    "triangles": 9754,
+    "meshes": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  },
+  {
+    "file": "Forge.fbx",
+    "triangles": 9750,
+    "meshes": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  },
+  {
+    "file": "Academy.fbx",
+    "triangles": 9968,
+    "meshes": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  },
+  {
+    "file": "Hospital.fbx",
+    "triangles": 9842,
+    "meshes": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  },
+  {
+    "file": "Quarry.fbx",
+    "triangles": 1664,
+    "meshes": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  },
+  {
+    "file": "PineA.fbx",
+    "triangles": 622,
+    "meshes": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  },
+  {
+    "file": "PineB.fbx",
+    "triangles": 622,
+    "meshes": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  },
+  {
+    "file": "MossRock.fbx",
+    "triangles": 60,
+    "meshes": 1,
+    "anchors": [
+      "GroundAnchor",
+      "UpAnchor",
+      "FrontAnchor"
+    ]
+  }
+]

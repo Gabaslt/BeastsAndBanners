@@ -1,0 +1,584 @@
+{
+  "validator": "Blender 4.3.2",
+  "scope": "Actual Blender reimport, not Unity/Android",
+  "assets": [
+    {
+      "asset": "Wolf/Wolf_0.fbx",
+      "triangles": 26942,
+      "mesh_objects": 15,
+      "materials": 14,
+      "required_nodes": [
+        "HeadPivot",
+        "ChestPivot",
+        "HipsPivot",
+        "TailPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "SwordPivot",
+        "Eye-1",
+        "Eye1"
+      ],
+      "bounds_size": [
+        1.8145,
+        1.2013,
+        2.4235
+      ]
+    },
+    {
+      "asset": "Wolf/Wolf_0_LOD.fbx",
+      "triangles": 10492,
+      "mesh_objects": 15,
+      "materials": 14,
+      "required_nodes": [
+        "HeadPivot",
+        "ChestPivot",
+        "HipsPivot",
+        "TailPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "SwordPivot",
+        "Eye-1",
+        "Eye1"
+      ],
+      "bounds_size": [
+        1.8119,
+        1.1979,
+        2.4237
+      ]
+    },
+    {
+      "asset": "Wolf/Wolf_1.fbx",
+      "triangles": 27872,
+      "mesh_objects": 15,
+      "materials": 17,
+      "required_nodes": [
+        "HeadPivot",
+        "ChestPivot",
+        "HipsPivot",
+        "TailPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "SwordPivot",
+        "Eye-1",
+        "Eye1"
+      ],
+      "bounds_size": [
+        1.8145,
+        1.2013,
+        2.4235
+      ]
+    },
+    {
+      "asset": "Wolf/Wolf_1_LOD.fbx",
+      "triangles": 10856,
+      "mesh_objects": 15,
+      "materials": 17,
+      "required_nodes": [
+        "HeadPivot",
+        "ChestPivot",
+        "HipsPivot",
+        "TailPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "SwordPivot",
+        "Eye-1",
+        "Eye1"
+      ],
+      "bounds_size": [
+        1.8145,
+        1.1979,
+        2.4237
+      ]
+    },
+    {
+      "asset": "Wolf/Wolf_2.fbx",
+      "triangles": 30826,
+      "mesh_objects": 15,
+      "materials": 19,
+      "required_nodes": [
+        "HeadPivot",
+        "ChestPivot",
+        "HipsPivot",
+        "TailPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "SwordPivot",
+        "Eye-1",
+        "Eye1"
+      ],
+      "bounds_size": [
+        1.8145,
+        1.2013,
+        2.4235
+      ]
+    },
+    {
+      "asset": "Wolf/Wolf_2_LOD.fbx",
+      "triangles": 12008,
+      "mesh_objects": 15,
+      "materials": 19,
+      "required_nodes": [
+        "HeadPivot",
+        "ChestPivot",
+        "HipsPivot",
+        "TailPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "SwordPivot",
+        "Eye-1",
+        "Eye1"
+      ],
+      "bounds_size": [
+        1.8145,
+        1.1979,
+        2.4237
+      ]
+    },
+    {
+      "asset": "Wolf/Wolf_3.fbx",
+      "triangles": 35710,
+      "mesh_objects": 16,
+      "materials": 19,
+      "required_nodes": [
+        "HeadPivot",
+        "ChestPivot",
+        "HipsPivot",
+        "TailPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "SwordPivot",
+        "Eye-1",
+        "Eye1"
+      ],
+      "bounds_size": [
+        1.8524,
+        1.2013,
+        2.4235
+      ]
+    },
+    {
+      "asset": "Wolf/Wolf_3_LOD.fbx",
+      "triangles": 13908,
+      "mesh_objects": 16,
+      "materials": 19,
+      "required_nodes": [
+        "HeadPivot",
+        "ChestPivot",
+        "HipsPivot",
+        "TailPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "SwordPivot",
+        "Eye-1",
+        "Eye1"
+      ],
+      "bounds_size": [
+        1.8516,
+        1.1979,
+        2.4237
+      ]
+    },
+    {
+      "asset": "Wolf/Wolf_4.fbx",
+      "triangles": 37934,
+      "mesh_objects": 16,
+      "materials": 19,
+      "required_nodes": [
+        "HeadPivot",
+        "ChestPivot",
+        "HipsPivot",
+        "TailPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "SwordPivot",
+        "Eye-1",
+        "Eye1"
+      ],
+      "bounds_size": [
+        1.9147,
+        1.2013,
+        2.4235
+      ]
+    },
+    {
+      "asset": "Wolf/Wolf_4_LOD.fbx",
+      "triangles": 14778,
+      "mesh_objects": 16,
+      "materials": 19,
+      "required_nodes": [
+        "HeadPivot",
+        "ChestPivot",
+        "HipsPivot",
+        "TailPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "SwordPivot",
+        "Eye-1",
+        "Eye1"
+      ],
+      "bounds_size": [
+        1.914,
+        1.1979,
+        2.4237
+      ]
+    },
+    {
+      "asset": "Wolf/Wolf_5.fbx",
+      "triangles": 38402,
+      "mesh_objects": 16,
+      "materials": 19,
+      "required_nodes": [
+        "HeadPivot",
+        "ChestPivot",
+        "HipsPivot",
+        "TailPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "SwordPivot",
+        "Eye-1",
+        "Eye1"
+      ],
+      "bounds_size": [
+        2.0854,
+        1.2013,
+        2.4521
+      ]
+    },
+    {
+      "asset": "Wolf/Wolf_5_LOD.fbx",
+      "triangles": 14960,
+      "mesh_objects": 16,
+      "materials": 19,
+      "required_nodes": [
+        "HeadPivot",
+        "ChestPivot",
+        "HipsPivot",
+        "TailPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "SwordPivot",
+        "Eye-1",
+        "Eye1"
+      ],
+      "bounds_size": [
+        2.084,
+        1.1979,
+        2.4523
+      ]
+    },
+    {
+      "asset": "City/TownHall.fbx",
+      "triangles": 26686,
+      "mesh_objects": 1,
+      "materials": 17,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        3.3903,
+        2.685,
+        3.5704
+      ]
+    },
+    {
+      "asset": "City/Barracks.fbx",
+      "triangles": 10320,
+      "mesh_objects": 1,
+      "materials": 15,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        2.19,
+        1.835,
+        2.4
+      ]
+    },
+    {
+      "asset": "City/Farm.fbx",
+      "triangles": 10044,
+      "mesh_objects": 1,
+      "materials": 15,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        2.19,
+        1.8655,
+        2.4
+      ]
+    },
+    {
+      "asset": "City/LumberMill.fbx",
+      "triangles": 9754,
+      "mesh_objects": 1,
+      "materials": 14,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        2.19,
+        1.835,
+        2.4
+      ]
+    },
+    {
+      "asset": "City/Forge.fbx",
+      "triangles": 9750,
+      "mesh_objects": 1,
+      "materials": 13,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        2.19,
+        2.0522,
+        2.4
+      ]
+    },
+    {
+      "asset": "City/Academy.fbx",
+      "triangles": 9968,
+      "mesh_objects": 1,
+      "materials": 17,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        2.19,
+        1.835,
+        2.4
+      ]
+    },
+    {
+      "asset": "City/Hospital.fbx",
+      "triangles": 9842,
+      "mesh_objects": 1,
+      "materials": 13,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        2.19,
+        1.835,
+        2.4
+      ]
+    },
+    {
+      "asset": "City/Quarry.fbx",
+      "triangles": 1664,
+      "mesh_objects": 1,
+      "materials": 7,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        2.15,
+        1.63,
+        1.66
+      ]
+    },
+    {
+      "asset": "City/PineA.fbx",
+      "triangles": 622,
+      "mesh_objects": 1,
+      "materials": 4,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        1.0975,
+        1.0803,
+        2.3953
+      ]
+    },
+    {
+      "asset": "City/PineB.fbx",
+      "triangles": 622,
+      "mesh_objects": 1,
+      "materials": 4,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        1.1258,
+        1.1639,
+        2.3953
+      ]
+    },
+    {
+      "asset": "City/MossRock.fbx",
+      "triangles": 60,
+      "mesh_objects": 1,
+      "materials": 3,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        0.8953,
+        0.8927,
+        0.31
+      ]
+    },
+    {
+      "asset": "Troops/Infantry.fbx",
+      "triangles": 4038,
+      "mesh_objects": 13,
+      "materials": 17,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor",
+        "ChestPivot",
+        "HeadPivot",
+        "LegLPivot",
+        "LegRPivot",
+        "KneeLPivot",
+        "KneeRPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "WeaponPivot"
+      ],
+      "bounds_size": [
+        0.8431,
+        0.5677,
+        1.448
+      ]
+    },
+    {
+      "asset": "Troops/Archers.fbx",
+      "triangles": 3148,
+      "mesh_objects": 14,
+      "materials": 17,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor",
+        "ChestPivot",
+        "HeadPivot",
+        "LegLPivot",
+        "LegRPivot",
+        "KneeLPivot",
+        "KneeRPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "WeaponPivot",
+        "ProjectileAnchor",
+        "TailPivot"
+      ],
+      "bounds_size": [
+        0.7241,
+        0.9784,
+        1.5191
+      ]
+    },
+    {
+      "asset": "Troops/Cavalry.fbx",
+      "triangles": 3508,
+      "mesh_objects": 19,
+      "materials": 20,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor",
+        "ChestPivot",
+        "HeadPivot",
+        "LegLPivot",
+        "LegRPivot",
+        "KneeLPivot",
+        "KneeRPivot",
+        "ArmLPivot",
+        "ArmRPivot",
+        "WeaponPivot",
+        "MountPivot",
+        "MountHeadPivot",
+        "MountFrontLPivot",
+        "MountFrontRPivot",
+        "MountRearLPivot",
+        "MountRearRPivot"
+      ],
+      "bounds_size": [
+        0.6732,
+        1.5583,
+        1.4861
+      ]
+    },
+    {
+      "asset": "Troops/Siege.fbx",
+      "triangles": 2684,
+      "mesh_objects": 8,
+      "materials": 9,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor",
+        "LauncherPivot",
+        "BoltPivot",
+        "FrontLWheelPivot",
+        "FrontRWheelPivot",
+        "RearLWheelPivot",
+        "RearRWheelPivot",
+        "ProjectileAnchor"
+      ],
+      "bounds_size": [
+        1.0364,
+        1.3468,
+        1.2803
+      ]
+    },
+    {
+      "asset": "Realm/RealmKeep.fbx",
+      "triangles": 2200,
+      "mesh_objects": 1,
+      "materials": 14,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        2.4553,
+        2.1176,
+        2.465
+      ]
+    },
+    {
+      "asset": "Realm/TerritoryOutpost.fbx",
+      "triangles": 2200,
+      "mesh_objects": 1,
+      "materials": 14,
+      "required_nodes": [
+        "GroundAnchor",
+        "UpAnchor",
+        "FrontAnchor"
+      ],
+      "bounds_size": [
+        1.8158,
+        1.8158,
+        2.475
+      ]
+    }
+  ]
+}

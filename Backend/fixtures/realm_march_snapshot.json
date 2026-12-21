@@ -1,0 +1,644 @@
+{
+  "allianceId": 1,
+  "allianceName": "Fixture Crest",
+  "alliances": [
+    {
+      "id": 1,
+      "members": 2,
+      "name": "Fixture Crest"
+    }
+  ],
+  "chat": [
+    {
+      "at": 1800002100,
+      "name": "FixtureRaven",
+      "text": "Fixture chat."
+    }
+  ],
+  "members": [
+    {
+      "allianceId": 1,
+      "army": 35,
+      "buildAt": 0,
+      "canHelp": false,
+      "hall": 2,
+      "id": 1,
+      "name": "FixtureWolf",
+      "points": 8,
+      "shieldUntil": 0,
+      "x": 0,
+      "z": 0
+    },
+    {
+      "allianceId": 1,
+      "army": 0,
+      "buildAt": 0,
+      "canHelp": false,
+      "hall": 2,
+      "id": 2,
+      "name": "FixtureRaven",
+      "points": 0,
+      "shieldUntil": 1800002062,
+      "x": 4,
+      "z": 0
+    }
+  ],
+  "name": "FixtureWolf",
+  "ok": true,
+  "owner": 1,
+  "rallies": [],
+  "rankings": [
+    {
+      "allianceId": 1,
+      "army": 35,
+      "buildAt": 0,
+      "canHelp": false,
+      "hall": 2,
+      "id": 1,
+      "name": "FixtureWolf",
+      "points": 8,
+      "shieldUntil": 0,
+      "x": 0,
+      "z": 0
+    },
+    {
+      "allianceId": 1,
+      "army": 0,
+      "buildAt": 0,
+      "canHelp": false,
+      "hall": 2,
+      "id": 2,
+      "name": "FixtureRaven",
+      "points": 0,
+      "shieldUntil": 1800002062,
+      "x": 4,
+      "z": 0
+    }
+  ],
+  "reports": [
+    {
+      "at": 1800001942,
+      "attacker": "FixtureWolf",
+      "defender": "FixtureRaven",
+      "enemyComposition": [
+        15,
+        7,
+        8,
+        0
+      ],
+      "enemyLost": 30,
+      "enemyStart": 30,
+      "food": 328,
+      "id": 1,
+      "playerComposition": [
+        35,
+        7,
+        8,
+        0
+      ],
+      "playerLossComposition": [
+        9,
+        0,
+        0,
+        0
+      ],
+      "playerLost": 9,
+      "playerStart": 50,
+      "rounds": [
+        {
+          "enemyComposition": [
+            13,
+            6,
+            7,
+            0
+          ],
+          "enemyLosses": 4,
+          "enemyRemaining": 26,
+          "playerComposition": [
+            33,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 2,
+          "playerRemaining": 48,
+          "round": 1
+        },
+        {
+          "enemyComposition": [
+            11,
+            5,
+            6,
+            0
+          ],
+          "enemyLosses": 4,
+          "enemyRemaining": 22,
+          "playerComposition": [
+            32,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 1,
+          "playerRemaining": 47,
+          "round": 2
+        },
+        {
+          "enemyComposition": [
+            9,
+            4,
+            5,
+            0
+          ],
+          "enemyLosses": 4,
+          "enemyRemaining": 18,
+          "playerComposition": [
+            31,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 1,
+          "playerRemaining": 46,
+          "round": 3
+        },
+        {
+          "enemyComposition": [
+            7,
+            3,
+            4,
+            0
+          ],
+          "enemyLosses": 4,
+          "enemyRemaining": 14,
+          "playerComposition": [
+            30,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 1,
+          "playerRemaining": 45,
+          "round": 4
+        },
+        {
+          "enemyComposition": [
+            5,
+            2,
+            3,
+            0
+          ],
+          "enemyLosses": 4,
+          "enemyRemaining": 10,
+          "playerComposition": [
+            29,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 1,
+          "playerRemaining": 44,
+          "round": 5
+        },
+        {
+          "enemyComposition": [
+            4,
+            1,
+            2,
+            0
+          ],
+          "enemyLosses": 3,
+          "enemyRemaining": 7,
+          "playerComposition": [
+            28,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 1,
+          "playerRemaining": 43,
+          "round": 6
+        },
+        {
+          "enemyComposition": [
+            2,
+            0,
+            1,
+            0
+          ],
+          "enemyLosses": 4,
+          "enemyRemaining": 3,
+          "playerComposition": [
+            27,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 1,
+          "playerRemaining": 42,
+          "round": 7
+        },
+        {
+          "enemyComposition": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "enemyLosses": 3,
+          "enemyRemaining": 0,
+          "playerComposition": [
+            26,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 1,
+          "playerRemaining": 41,
+          "round": 8
+        }
+      ],
+      "victory": true
+    }
+  ],
+  "selfId": 1,
+  "serverTime": 1800002144,
+  "state": {
+    "battlesWon": 1,
+    "buildAt": 0,
+    "buildTarget": "",
+    "campaignProgress": 0,
+    "claimedQuests": [],
+    "dayReward": 1,
+    "food": 5270,
+    "foodRemainder": 48,
+    "fortCaptures": 0,
+    "gatheredResources": 0,
+    "gold": 1136,
+    "hall": 2,
+    "healAt": 0,
+    "healCount": 0,
+    "healedUnits": 0,
+    "helpedBuildAt": 0,
+    "helpedBy": [],
+    "huntsWon": 1,
+    "lastDaily": 20833,
+    "lastPveReport": {
+      "at": 1800002133,
+      "attacker": "FixtureWolf",
+      "defender": "Meadow prowlers",
+      "enemyComposition": [
+        9,
+        4,
+        0,
+        0
+      ],
+      "enemyLost": 13,
+      "enemyStart": 13,
+      "id": 1,
+      "playerComposition": [
+        26,
+        7,
+        8,
+        0
+      ],
+      "playerLossComposition": [
+        5,
+        0,
+        0,
+        0
+      ],
+      "playerLost": 5,
+      "playerStart": 41,
+      "rounds": [
+        {
+          "enemyComposition": [
+            7,
+            3,
+            0,
+            0
+          ],
+          "enemyLosses": 3,
+          "enemyRemaining": 10,
+          "playerComposition": [
+            25,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 1,
+          "playerRemaining": 40,
+          "round": 1
+        },
+        {
+          "enemyComposition": [
+            5,
+            2,
+            0,
+            0
+          ],
+          "enemyLosses": 3,
+          "enemyRemaining": 7,
+          "playerComposition": [
+            24,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 1,
+          "playerRemaining": 39,
+          "round": 2
+        },
+        {
+          "enemyComposition": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "enemyLosses": 3,
+          "enemyRemaining": 4,
+          "playerComposition": [
+            23,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 1,
+          "playerRemaining": 38,
+          "round": 3
+        },
+        {
+          "enemyComposition": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "enemyLosses": 3,
+          "enemyRemaining": 1,
+          "playerComposition": [
+            22,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 1,
+          "playerRemaining": 37,
+          "round": 4
+        },
+        {
+          "enemyComposition": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "enemyLosses": 1,
+          "enemyRemaining": 0,
+          "playerComposition": [
+            21,
+            7,
+            8,
+            0
+          ],
+          "playerLosses": 1,
+          "playerRemaining": 36,
+          "round": 5
+        }
+      ],
+      "siteName": "Meadow prowlers",
+      "stage": 1,
+      "victory": true
+    },
+    "lastRallyReport": null,
+    "lastTerritoryDaily": -1,
+    "lastWorldReport": null,
+    "levels": [
+      2,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "losses": 0,
+    "march": {
+      "arrival": 1800002149,
+      "departure": 1800002141,
+      "due": 1800002149,
+      "hall": 2,
+      "heroElement": 2,
+      "heroLevel": 1,
+      "heroStars": 1,
+      "kind": "pve",
+      "loot": 0,
+      "phase": "outbound",
+      "recalled": false,
+      "report": null,
+      "returnFraction": 1.0,
+      "returnStart": 0,
+      "rewards": null,
+      "siteId": "berries",
+      "tactics": 0,
+      "target": 0,
+      "travel": 8,
+      "troops": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "wounded": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "points": 8,
+    "produced": 1800002140,
+    "pveReportSerial": 1,
+    "raidCooldown": 1800002020,
+    "rallyNotice": "",
+    "rallyReportSerial": 0,
+    "rallyWins": 0,
+    "realmX": 0,
+    "realmZ": 0,
+    "researchAt": 0,
+    "researchTarget": "",
+    "schema": 2,
+    "shieldUntil": 0,
+    "stamina": 95,
+    "staminaAt": 1800002100,
+    "stone": 2840,
+    "techs": [
+      1,
+      0,
+      0
+    ],
+    "trainAt": 0,
+    "trainCount": 0,
+    "trainType": 0,
+    "trainedSiege": 0,
+    "trainedUnits": 20,
+    "troops": [
+      20,
+      7,
+      8,
+      0
+    ],
+    "wins": 1,
+    "wolfElement": 2,
+    "wolfLevel": 1,
+    "wolfParts": 0,
+    "wolfShards": 10,
+    "wolfStars": 1,
+    "wolfXp": 60,
+    "wood": 4153,
+    "woodRemainder": 24,
+    "worldReportSerial": 0,
+    "wounded": [
+      7,
+      0,
+      0,
+      0
+    ]
+  },
+  "targets": [],
+  "world": {
+    "cities": [
+      {
+        "allianceId": 1,
+        "army": 35,
+        "buildAt": 0,
+        "canHelp": false,
+        "hall": 2,
+        "id": 1,
+        "name": "FixtureWolf",
+        "points": 8,
+        "shieldUntil": 0,
+        "x": 0,
+        "z": 0
+      },
+      {
+        "allianceId": 1,
+        "army": 0,
+        "buildAt": 0,
+        "canHelp": false,
+        "hall": 2,
+        "id": 2,
+        "name": "FixtureRaven",
+        "points": 0,
+        "shieldUntil": 1800002062,
+        "x": 4,
+        "z": 0
+      }
+    ],
+    "forts": [
+      {
+        "allianceId": 0,
+        "allianceName": "",
+        "army": 32,
+        "capturedAt": 0,
+        "id": "fort_2_2",
+        "level": 1,
+        "name": "Ridgewatch 2,2",
+        "protectedUntil": 0,
+        "x": 2,
+        "z": 2
+      },
+      {
+        "allianceId": 0,
+        "allianceName": "",
+        "army": 54,
+        "capturedAt": 0,
+        "id": "fort_-10_2",
+        "level": 3,
+        "name": "Ridgewatch -10,2",
+        "protectedUntil": 0,
+        "x": -10,
+        "z": 2
+      },
+      {
+        "allianceId": 0,
+        "allianceName": "",
+        "army": 54,
+        "capturedAt": 0,
+        "id": "fort_2_-10",
+        "level": 3,
+        "name": "Ridgewatch 2,-10",
+        "protectedUntil": 0,
+        "x": 2,
+        "z": -10
+      },
+      {
+        "allianceId": 0,
+        "allianceName": "",
+        "army": 42,
+        "capturedAt": 0,
+        "id": "fort_-10_-10",
+        "level": 2,
+        "name": "Ridgewatch -10,-10",
+        "protectedUntil": 0,
+        "x": -10,
+        "z": -10
+      },
+      {
+        "allianceId": 0,
+        "allianceName": "",
+        "army": 54,
+        "capturedAt": 0,
+        "id": "fort_14_2",
+        "level": 3,
+        "name": "Ridgewatch 14,2",
+        "protectedUntil": 0,
+        "x": 14,
+        "z": 2
+      },
+      {
+        "allianceId": 0,
+        "allianceName": "",
+        "army": 54,
+        "capturedAt": 0,
+        "id": "fort_2_14",
+        "level": 3,
+        "name": "Ridgewatch 2,14",
+        "protectedUntil": 0,
+        "x": 2,
+        "z": 14
+      },
+      {
+        "allianceId": 0,
+        "allianceName": "",
+        "army": 32,
+        "capturedAt": 0,
+        "id": "fort_-10_14",
+        "level": 1,
+        "name": "Ridgewatch -10,14",
+        "protectedUntil": 0,
+        "x": -10,
+        "z": 14
+      },
+      {
+        "allianceId": 0,
+        "allianceName": "",
+        "army": 32,
+        "capturedAt": 0,
+        "id": "fort_14_-10",
+        "level": 1,
+        "name": "Ridgewatch 14,-10",
+        "protectedUntil": 0,
+        "x": 14,
+        "z": -10
+      }
+    ],
+    "radius": 18,
+    "territories": 0,
+    "territoryStrength": 0,
+    "x": 0,
+    "z": 0
+  }
+}
